@@ -63,6 +63,8 @@ date,interval,data_type,key
 2026-11-01,daily,aggTrades,data/futures/um/daily/aggTrades/RDWUSDT/RDWUSDT-aggTrades-2026-11-01.zip
 2026-11-01,daily,bookDepth,data/futures/um/daily/bookDepth/RDWUSDT/RDWUSDT-bookDepth-2026-11-01.zip
 2026-11-01,daily,metrics,data/futures/um/daily/metrics/RDWUSDT/RDWUSDT-metrics-2026-11-01.zip
+2026-11-01,monthly,aggTrades,data/futures/um/monthly/aggTrades/RDWUSDT/RDWUSDT-aggTrades-2026-11.zip
+2026-11-01,monthly,trades,data/futures/um/monthly/trades/RDWUSDT/RDWUSDT-trades-2026-11.zip
 2026-11-02,daily,aggTrades,data/futures/um/daily/aggTrades/RDWUSDT/RDWUSDT-aggTrades-2026-11-02.zip
 2026-11-02,daily,bookDepth,data/futures/um/daily/bookDepth/RDWUSDT/RDWUSDT-bookDepth-2026-11-02.zip
 2026-11-02,daily,metrics,data/futures/um/daily/metrics/RDWUSDT/RDWUSDT-metrics-2026-11-02.zip
@@ -147,3 +149,6 @@ date,interval,data_type,key
 2026-11-29,daily,aggTrades,data/futures/um/daily/aggTrades/RDWUSDT/RDWUSDT-aggTrades-2026-11-29.zip
 2026-11-29,daily,bookDepth,data/futures/um/daily/bookDepth/RDWUSDT/RDWUSDT-bookDepth-2026-11-29.zip
 2026-11-29,daily,metrics,data/futures/um/daily/metrics/RDWUSDT/RDWUSDT-metrics-2026-11-29.zip
+2026-11-30,daily,aggTrades,data/futures/um/daily/aggTrades/RDWUSDT/RDWUSDT-aggTrades-2026-11-30.zip
+2026-11-30,daily,bookDepth,data/futures/um/daily/bookDepth/RDWUSDT/RDWUSDT-bookDepth-2026-11-30.zip
+2026-11-30,daily,metrics,data/futures/um/daily/metrics/RDWUSDT/RDWUSDT-metrics-2026-11-30.zip

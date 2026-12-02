@@ -1,7 +1,11 @@
 date,interval,data_type,key
+2026-11-01,monthly,aggTrades,data/futures/um/monthly/aggTrades/XIAOMIUSDT/XIAOMIUSDT-aggTrades-2026-11.zip
+2026-11-01,monthly,trades,data/futures/um/monthly/trades/XIAOMIUSDT/XIAOMIUSDT-trades-2026-11.zip
 2026-11-27,daily,aggTrades,data/futures/um/daily/aggTrades/XIAOMIUSDT/XIAOMIUSDT-aggTrades-2026-11-27.zip
 2026-11-27,daily,metrics,data/futures/um/daily/metrics/XIAOMIUSDT/XIAOMIUSDT-metrics-2026-11-27.zip
 2026-11-28,daily,aggTrades,data/futures/um/daily/aggTrades/XIAOMIUSDT/XIAOMIUSDT-aggTrades-2026-11-28.zip
 2026-11-28,daily,metrics,data/futures/um/daily/metrics/XIAOMIUSDT/XIAOMIUSDT-metrics-2026-11-28.zip
 2026-11-29,daily,aggTrades,data/futures/um/daily/aggTrades/XIAOMIUSDT/XIAOMIUSDT-aggTrades-2026-11-29.zip
 2026-11-29,daily,metrics,data/futures/um/daily/metrics/XIAOMIUSDT/XIAOMIUSDT-metrics-2026-11-29.zip
+2026-11-30,daily,aggTrades,data/futures/um/daily/aggTrades/XIAOMIUSDT/XIAOMIUSDT-aggTrades-2026-11-30.zip
+2026-11-30,daily,metrics,data/futures/um/daily/metrics/XIAOMIUSDT/XIAOMIUSDT-metrics-2026-11-30.zip

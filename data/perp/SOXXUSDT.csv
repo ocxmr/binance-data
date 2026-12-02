@@ -1,4 +1,6 @@
 date,interval,data_type,key
+2026-11-01,monthly,aggTrades,data/futures/um/monthly/aggTrades/SOXXUSDT/SOXXUSDT-aggTrades-2026-11.zip
+2026-11-01,monthly,trades,data/futures/um/monthly/trades/SOXXUSDT/SOXXUSDT-trades-2026-11.zip
 2026-11-18,daily,aggTrades,data/futures/um/daily/aggTrades/SOXXUSDT/SOXXUSDT-aggTrades-2026-11-18.zip
 2026-11-18,daily,metrics,data/futures/um/daily/metrics/SOXXUSDT/SOXXUSDT-metrics-2026-11-18.zip
 2026-11-19,daily,aggTrades,data/futures/um/daily/aggTrades/SOXXUSDT/SOXXUSDT-aggTrades-2026-11-19.zip
@@ -30,3 +32,6 @@ date,interval,data_type,key
 2026-11-29,daily,aggTrades,data/futures/um/daily/aggTrades/SOXXUSDT/SOXXUSDT-aggTrades-2026-11-29.zip
 2026-11-29,daily,bookDepth,data/futures/um/daily/bookDepth/SOXXUSDT/SOXXUSDT-bookDepth-2026-11-29.zip
 2026-11-29,daily,metrics,data/futures/um/daily/metrics/SOXXUSDT/SOXXUSDT-metrics-2026-11-29.zip
+2026-11-30,daily,aggTrades,data/futures/um/daily/aggTrades/SOXXUSDT/SOXXUSDT-aggTrades-2026-11-30.zip
+2026-11-30,daily,bookDepth,data/futures/um/daily/bookDepth/SOXXUSDT/SOXXUSDT-bookDepth-2026-11-30.zip
+2026-11-30,daily,metrics,data/futures/um/daily/metrics/SOXXUSDT/SOXXUSDT-metrics-2026-11-30.zip
