@@ -1311,3 +1311,5 @@ date,interval,data_type,key
 2026-11-28,daily,metrics,data/futures/um/daily/metrics/PTBUSDT/PTBUSDT-metrics-2026-11-28.zip
 2026-11-29,daily,metrics,data/futures/um/daily/metrics/PTBUSDT/PTBUSDT-metrics-2026-11-29.zip
 2026-11-30,daily,metrics,data/futures/um/daily/metrics/PTBUSDT/PTBUSDT-metrics-2026-11-30.zip
+2026-12-01,daily,metrics,data/futures/um/daily/metrics/PTBUSDT/PTBUSDT-metrics-2026-12-01.zip
+2026-12-02,daily,metrics,data/futures/um/daily/metrics/PTBUSDT/PTBUSDT-metrics-2026-12-02.zip
