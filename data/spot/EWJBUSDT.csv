@@ -1,4 +1,6 @@
 date,interval,data_type,key
+2026-11-01,monthly,aggTrades,data/spot/monthly/aggTrades/EWJBUSDT/EWJBUSDT-aggTrades-2026-11.zip
+2026-11-01,monthly,trades,data/spot/monthly/trades/EWJBUSDT/EWJBUSDT-trades-2026-11.zip
 2026-11-18,daily,aggTrades,data/spot/daily/aggTrades/EWJBUSDT/EWJBUSDT-aggTrades-2026-11-18.zip
 2026-11-19,daily,aggTrades,data/spot/daily/aggTrades/EWJBUSDT/EWJBUSDT-aggTrades-2026-11-19.zip
 2026-11-20,daily,aggTrades,data/spot/daily/aggTrades/EWJBUSDT/EWJBUSDT-aggTrades-2026-11-20.zip
@@ -18,3 +20,4 @@ date,interval,data_type,key
 2026-12-04,daily,aggTrades,data/spot/daily/aggTrades/EWJBUSDT/EWJBUSDT-aggTrades-2026-12-04.zip
 2026-12-05,daily,aggTrades,data/spot/daily/aggTrades/EWJBUSDT/EWJBUSDT-aggTrades-2026-12-05.zip
 2026-12-06,daily,aggTrades,data/spot/daily/aggTrades/EWJBUSDT/EWJBUSDT-aggTrades-2026-12-06.zip
+2026-12-07,daily,aggTrades,data/spot/daily/aggTrades/EWJBUSDT/EWJBUSDT-aggTrades-2026-12-07.zip

@@ -210,3 +210,6 @@ date,interval,data_type,key
 2026-12-06,daily,aggTrades,data/futures/um/daily/aggTrades/UNHUSDT/UNHUSDT-aggTrades-2026-12-06.zip
 2026-12-06,daily,bookDepth,data/futures/um/daily/bookDepth/UNHUSDT/UNHUSDT-bookDepth-2026-12-06.zip
 2026-12-06,daily,metrics,data/futures/um/daily/metrics/UNHUSDT/UNHUSDT-metrics-2026-12-06.zip
+2026-12-07,daily,aggTrades,data/futures/um/daily/aggTrades/UNHUSDT/UNHUSDT-aggTrades-2026-12-07.zip
+2026-12-07,daily,bookDepth,data/futures/um/daily/bookDepth/UNHUSDT/UNHUSDT-bookDepth-2026-12-07.zip
+2026-12-07,daily,metrics,data/futures/um/daily/metrics/UNHUSDT/UNHUSDT-metrics-2026-12-07.zip

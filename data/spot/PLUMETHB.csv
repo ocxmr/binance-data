@@ -40,6 +40,8 @@ date,interval,data_type,key
 2026-10-28,daily,aggTrades,data/spot/daily/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-10-28.zip
 2026-10-29,daily,aggTrades,data/spot/daily/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-10-29.zip
 2026-11-01,daily,aggTrades,data/spot/daily/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-11-01.zip
+2026-11-01,monthly,aggTrades,data/spot/monthly/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-11.zip
+2026-11-01,monthly,trades,data/spot/monthly/trades/PLUMETHB/PLUMETHB-trades-2026-11.zip
 2026-11-04,daily,aggTrades,data/spot/daily/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-11-04.zip
 2026-11-05,daily,aggTrades,data/spot/daily/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-11-05.zip
 2026-11-07,daily,aggTrades,data/spot/daily/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-11-07.zip
@@ -58,3 +60,4 @@ date,interval,data_type,key
 2026-12-02,daily,aggTrades,data/spot/daily/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-12-02.zip
 2026-12-04,daily,aggTrades,data/spot/daily/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-12-04.zip
 2026-12-05,daily,aggTrades,data/spot/daily/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-12-05.zip
+2026-12-07,daily,aggTrades,data/spot/daily/aggTrades/PLUMETHB/PLUMETHB-aggTrades-2026-12-07.zip
