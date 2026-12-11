@@ -25,3 +25,5 @@ date,interval,data_type,key
 2026-12-07,daily,metrics,data/futures/um/daily/metrics/HK1888USDT/HK1888USDT-metrics-2026-12-07.zip
 2026-12-08,daily,aggTrades,data/futures/um/daily/aggTrades/HK1888USDT/HK1888USDT-aggTrades-2026-12-08.zip
 2026-12-08,daily,metrics,data/futures/um/daily/metrics/HK1888USDT/HK1888USDT-metrics-2026-12-08.zip
+2026-12-09,daily,aggTrades,data/futures/um/daily/aggTrades/HK1888USDT/HK1888USDT-aggTrades-2026-12-09.zip
+2026-12-09,daily,metrics,data/futures/um/daily/metrics/HK1888USDT/HK1888USDT-metrics-2026-12-09.zip
