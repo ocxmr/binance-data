@@ -294,3 +294,5 @@ date,interval,data_type,key
 2026-12-08,daily,aggTrades,data/spot/daily/aggTrades/TAOUSD1/TAOUSD1-aggTrades-2026-12-08.zip
 2026-12-09,daily,aggTrades,data/spot/daily/aggTrades/TAOUSD1/TAOUSD1-aggTrades-2026-12-09.zip
 2026-12-11,daily,aggTrades,data/spot/daily/aggTrades/TAOUSD1/TAOUSD1-aggTrades-2026-12-11.zip
+2026-12-13,daily,aggTrades,data/spot/daily/aggTrades/TAOUSD1/TAOUSD1-aggTrades-2026-12-13.zip
+2026-12-14,daily,aggTrades,data/spot/daily/aggTrades/TAOUSD1/TAOUSD1-aggTrades-2026-12-14.zip
