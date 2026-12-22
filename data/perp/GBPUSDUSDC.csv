@@ -5,3 +5,5 @@ date,interval,data_type,key
 2026-12-19,daily,metrics,data/futures/um/daily/metrics/GBPUSDUSDC/GBPUSDUSDC-metrics-2026-12-19.zip
 2026-12-20,daily,aggTrades,data/futures/um/daily/aggTrades/GBPUSDUSDC/GBPUSDUSDC-aggTrades-2026-12-20.zip
 2026-12-20,daily,metrics,data/futures/um/daily/metrics/GBPUSDUSDC/GBPUSDUSDC-metrics-2026-12-20.zip
+2026-12-21,daily,aggTrades,data/futures/um/daily/aggTrades/GBPUSDUSDC/GBPUSDUSDC-aggTrades-2026-12-21.zip
+2026-12-21,daily,metrics,data/futures/um/daily/metrics/GBPUSDUSDC/GBPUSDUSDC-metrics-2026-12-21.zip
