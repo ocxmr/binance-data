@@ -348,3 +348,8 @@ date,interval,data_type,key
 2022-01-13,daily,metrics,data/futures/um/daily/metrics/BTTUSDT/BTTUSDT-metrics-2022-01-13.zip
 2022-01-14,daily,aggTrades,data/futures/um/daily/aggTrades/BTTUSDT/BTTUSDT-aggTrades-2022-01-14.zip
 2022-01-14,daily,metrics,data/futures/um/daily/metrics/BTTUSDT/BTTUSDT-metrics-2022-01-14.zip
+2022-01-15,daily,metrics,data/futures/um/daily/metrics/BTTUSDT/BTTUSDT-metrics-2022-01-15.zip
+2022-01-16,daily,metrics,data/futures/um/daily/metrics/BTTUSDT/BTTUSDT-metrics-2022-01-16.zip
+2022-01-17,daily,metrics,data/futures/um/daily/metrics/BTTUSDT/BTTUSDT-metrics-2022-01-17.zip
+2022-01-18,daily,metrics,data/futures/um/daily/metrics/BTTUSDT/BTTUSDT-metrics-2022-01-18.zip
+2022-01-19,daily,metrics,data/futures/um/daily/metrics/BTTUSDT/BTTUSDT-metrics-2022-01-19.zip

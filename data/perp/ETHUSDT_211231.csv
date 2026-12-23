@@ -139,3 +139,4 @@ date,interval,data_type,key
 2021-12-30,daily,metrics,data/futures/um/daily/metrics/ETHUSDT_211231/ETHUSDT_211231-metrics-2021-12-30.zip
 2021-12-31,daily,aggTrades,data/futures/um/daily/aggTrades/ETHUSDT_211231/ETHUSDT_211231-aggTrades-2021-12-31.zip
 2021-12-31,daily,metrics,data/futures/um/daily/metrics/ETHUSDT_211231/ETHUSDT_211231-metrics-2021-12-31.zip
+2022-01-01,daily,metrics,data/futures/um/daily/metrics/ETHUSDT_211231/ETHUSDT_211231-metrics-2022-01-01.zip
