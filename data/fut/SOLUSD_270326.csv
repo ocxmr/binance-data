@@ -21,3 +21,6 @@ date,interval,data_type,key
 2026-12-23,daily,aggTrades,data/futures/cm/daily/aggTrades/SOLUSD_270326/SOLUSD_270326-aggTrades-2026-12-23.zip
 2026-12-23,daily,bookDepth,data/futures/cm/daily/bookDepth/SOLUSD_270326/SOLUSD_270326-bookDepth-2026-12-23.zip
 2026-12-23,daily,metrics,data/futures/cm/daily/metrics/SOLUSD_270326/SOLUSD_270326-metrics-2026-12-23.zip
+2026-12-24,daily,aggTrades,data/futures/cm/daily/aggTrades/SOLUSD_270326/SOLUSD_270326-aggTrades-2026-12-24.zip
+2026-12-24,daily,bookDepth,data/futures/cm/daily/bookDepth/SOLUSD_270326/SOLUSD_270326-bookDepth-2026-12-24.zip
+2026-12-24,daily,metrics,data/futures/cm/daily/metrics/SOLUSD_270326/SOLUSD_270326-metrics-2026-12-24.zip
