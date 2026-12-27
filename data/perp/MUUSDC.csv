@@ -5,3 +5,5 @@ date,interval,data_type,key
 2026-12-24,daily,metrics,data/futures/um/daily/metrics/MUUSDC/MUUSDC-metrics-2026-12-24.zip
 2026-12-25,daily,aggTrades,data/futures/um/daily/aggTrades/MUUSDC/MUUSDC-aggTrades-2026-12-25.zip
 2026-12-25,daily,metrics,data/futures/um/daily/metrics/MUUSDC/MUUSDC-metrics-2026-12-25.zip
+2026-12-26,daily,aggTrades,data/futures/um/daily/aggTrades/MUUSDC/MUUSDC-aggTrades-2026-12-26.zip
+2026-12-26,daily,metrics,data/futures/um/daily/metrics/MUUSDC/MUUSDC-metrics-2026-12-26.zip
