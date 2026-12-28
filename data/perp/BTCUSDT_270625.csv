@@ -3,3 +3,5 @@ date,interval,data_type,key
 2026-12-25,daily,metrics,data/futures/um/daily/metrics/BTCUSDT_270625/BTCUSDT_270625-metrics-2026-12-25.zip
 2026-12-26,daily,aggTrades,data/futures/um/daily/aggTrades/BTCUSDT_270625/BTCUSDT_270625-aggTrades-2026-12-26.zip
 2026-12-26,daily,metrics,data/futures/um/daily/metrics/BTCUSDT_270625/BTCUSDT_270625-metrics-2026-12-26.zip
+2026-12-27,daily,aggTrades,data/futures/um/daily/aggTrades/BTCUSDT_270625/BTCUSDT_270625-aggTrades-2026-12-27.zip
+2026-12-27,daily,metrics,data/futures/um/daily/metrics/BTCUSDT_270625/BTCUSDT_270625-metrics-2026-12-27.zip

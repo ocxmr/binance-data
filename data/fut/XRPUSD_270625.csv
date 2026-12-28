@@ -5,3 +5,6 @@ date,interval,data_type,key
 2026-12-26,daily,aggTrades,data/futures/cm/daily/aggTrades/XRPUSD_270625/XRPUSD_270625-aggTrades-2026-12-26.zip
 2026-12-26,daily,bookDepth,data/futures/cm/daily/bookDepth/XRPUSD_270625/XRPUSD_270625-bookDepth-2026-12-26.zip
 2026-12-26,daily,metrics,data/futures/cm/daily/metrics/XRPUSD_270625/XRPUSD_270625-metrics-2026-12-26.zip
+2026-12-27,daily,aggTrades,data/futures/cm/daily/aggTrades/XRPUSD_270625/XRPUSD_270625-aggTrades-2026-12-27.zip
+2026-12-27,daily,bookDepth,data/futures/cm/daily/bookDepth/XRPUSD_270625/XRPUSD_270625-bookDepth-2026-12-27.zip
+2026-12-27,daily,metrics,data/futures/cm/daily/metrics/XRPUSD_270625/XRPUSD_270625-metrics-2026-12-27.zip
