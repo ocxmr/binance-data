@@ -1,4 +1,6 @@
 date,interval,data_type,key
+2026-12-01,monthly,aggTrades,data/futures/um/monthly/aggTrades/ANDDUSDT/ANDDUSDT-aggTrades-2026-12.zip
+2026-12-01,monthly,trades,data/futures/um/monthly/trades/ANDDUSDT/ANDDUSDT-trades-2026-12.zip
 2026-12-08,daily,aggTrades,data/futures/um/daily/aggTrades/ANDDUSDT/ANDDUSDT-aggTrades-2026-12-08.zip
 2026-12-08,daily,metrics,data/futures/um/daily/metrics/ANDDUSDT/ANDDUSDT-metrics-2026-12-08.zip
 2026-12-09,daily,aggTrades,data/futures/um/daily/aggTrades/ANDDUSDT/ANDDUSDT-aggTrades-2026-12-09.zip
@@ -66,3 +68,6 @@ date,interval,data_type,key
 2026-12-30,daily,aggTrades,data/futures/um/daily/aggTrades/ANDDUSDT/ANDDUSDT-aggTrades-2026-12-30.zip
 2026-12-30,daily,bookDepth,data/futures/um/daily/bookDepth/ANDDUSDT/ANDDUSDT-bookDepth-2026-12-30.zip
 2026-12-30,daily,metrics,data/futures/um/daily/metrics/ANDDUSDT/ANDDUSDT-metrics-2026-12-30.zip
+2026-12-31,daily,aggTrades,data/futures/um/daily/aggTrades/ANDDUSDT/ANDDUSDT-aggTrades-2026-12-31.zip
+2026-12-31,daily,bookDepth,data/futures/um/daily/bookDepth/ANDDUSDT/ANDDUSDT-bookDepth-2026-12-31.zip
+2026-12-31,daily,metrics,data/futures/um/daily/metrics/ANDDUSDT/ANDDUSDT-metrics-2026-12-31.zip

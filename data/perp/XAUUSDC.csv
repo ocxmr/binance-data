@@ -1,4 +1,6 @@
 date,interval,data_type,key
+2026-12-01,monthly,aggTrades,data/futures/um/monthly/aggTrades/XAUUSDC/XAUUSDC-aggTrades-2026-12.zip
+2026-12-01,monthly,trades,data/futures/um/monthly/trades/XAUUSDC/XAUUSDC-trades-2026-12.zip
 2026-12-21,daily,aggTrades,data/futures/um/daily/aggTrades/XAUUSDC/XAUUSDC-aggTrades-2026-12-21.zip
 2026-12-21,daily,metrics,data/futures/um/daily/metrics/XAUUSDC/XAUUSDC-metrics-2026-12-21.zip
 2026-12-22,daily,aggTrades,data/futures/um/daily/aggTrades/XAUUSDC/XAUUSDC-aggTrades-2026-12-22.zip
@@ -19,3 +21,5 @@ date,interval,data_type,key
 2026-12-29,daily,metrics,data/futures/um/daily/metrics/XAUUSDC/XAUUSDC-metrics-2026-12-29.zip
 2026-12-30,daily,aggTrades,data/futures/um/daily/aggTrades/XAUUSDC/XAUUSDC-aggTrades-2026-12-30.zip
 2026-12-30,daily,metrics,data/futures/um/daily/metrics/XAUUSDC/XAUUSDC-metrics-2026-12-30.zip
+2026-12-31,daily,aggTrades,data/futures/um/daily/aggTrades/XAUUSDC/XAUUSDC-aggTrades-2026-12-31.zip
+2026-12-31,daily,metrics,data/futures/um/daily/metrics/XAUUSDC/XAUUSDC-metrics-2026-12-31.zip

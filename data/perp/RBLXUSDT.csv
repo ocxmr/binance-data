@@ -1,4 +1,6 @@
 date,interval,data_type,key
+2026-12-01,monthly,aggTrades,data/futures/um/monthly/aggTrades/RBLXUSDT/RBLXUSDT-aggTrades-2026-12.zip
+2026-12-01,monthly,trades,data/futures/um/monthly/trades/RBLXUSDT/RBLXUSDT-trades-2026-12.zip
 2026-12-17,daily,aggTrades,data/futures/um/daily/aggTrades/RBLXUSDT/RBLXUSDT-aggTrades-2026-12-17.zip
 2026-12-17,daily,metrics,data/futures/um/daily/metrics/RBLXUSDT/RBLXUSDT-metrics-2026-12-17.zip
 2026-12-18,daily,aggTrades,data/futures/um/daily/aggTrades/RBLXUSDT/RBLXUSDT-aggTrades-2026-12-18.zip
@@ -27,3 +29,5 @@ date,interval,data_type,key
 2026-12-29,daily,metrics,data/futures/um/daily/metrics/RBLXUSDT/RBLXUSDT-metrics-2026-12-29.zip
 2026-12-30,daily,aggTrades,data/futures/um/daily/aggTrades/RBLXUSDT/RBLXUSDT-aggTrades-2026-12-30.zip
 2026-12-30,daily,metrics,data/futures/um/daily/metrics/RBLXUSDT/RBLXUSDT-metrics-2026-12-30.zip
+2026-12-31,daily,aggTrades,data/futures/um/daily/aggTrades/RBLXUSDT/RBLXUSDT-aggTrades-2026-12-31.zip
+2026-12-31,daily,metrics,data/futures/um/daily/metrics/RBLXUSDT/RBLXUSDT-metrics-2026-12-31.zip

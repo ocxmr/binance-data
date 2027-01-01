@@ -1,4 +1,6 @@
 date,interval,data_type,key
+2026-12-01,monthly,aggTrades,data/futures/um/monthly/aggTrades/MEDIATEKUSDT/MEDIATEKUSDT-aggTrades-2026-12.zip
+2026-12-01,monthly,trades,data/futures/um/monthly/trades/MEDIATEKUSDT/MEDIATEKUSDT-trades-2026-12.zip
 2026-12-03,daily,aggTrades,data/futures/um/daily/aggTrades/MEDIATEKUSDT/MEDIATEKUSDT-aggTrades-2026-12-03.zip
 2026-12-03,daily,metrics,data/futures/um/daily/metrics/MEDIATEKUSDT/MEDIATEKUSDT-metrics-2026-12-03.zip
 2026-12-04,daily,aggTrades,data/futures/um/daily/aggTrades/MEDIATEKUSDT/MEDIATEKUSDT-aggTrades-2026-12-04.zip
@@ -76,3 +78,6 @@ date,interval,data_type,key
 2026-12-30,daily,aggTrades,data/futures/um/daily/aggTrades/MEDIATEKUSDT/MEDIATEKUSDT-aggTrades-2026-12-30.zip
 2026-12-30,daily,bookDepth,data/futures/um/daily/bookDepth/MEDIATEKUSDT/MEDIATEKUSDT-bookDepth-2026-12-30.zip
 2026-12-30,daily,metrics,data/futures/um/daily/metrics/MEDIATEKUSDT/MEDIATEKUSDT-metrics-2026-12-30.zip
+2026-12-31,daily,aggTrades,data/futures/um/daily/aggTrades/MEDIATEKUSDT/MEDIATEKUSDT-aggTrades-2026-12-31.zip
+2026-12-31,daily,bookDepth,data/futures/um/daily/bookDepth/MEDIATEKUSDT/MEDIATEKUSDT-bookDepth-2026-12-31.zip
+2026-12-31,daily,metrics,data/futures/um/daily/metrics/MEDIATEKUSDT/MEDIATEKUSDT-metrics-2026-12-31.zip
