@@ -4228,3 +4228,6 @@ date,interval,data_type,key
 2026-12-31,daily,aggTrades,data/futures/um/daily/aggTrades/ARBUSDT/ARBUSDT-aggTrades-2026-12-31.zip
 2026-12-31,daily,bookDepth,data/futures/um/daily/bookDepth/ARBUSDT/ARBUSDT-bookDepth-2026-12-31.zip
 2026-12-31,daily,metrics,data/futures/um/daily/metrics/ARBUSDT/ARBUSDT-metrics-2026-12-31.zip
+2027-01-01,daily,aggTrades,data/futures/um/daily/aggTrades/ARBUSDT/ARBUSDT-aggTrades-2027-01-01.zip
+2027-01-01,daily,bookDepth,data/futures/um/daily/bookDepth/ARBUSDT/ARBUSDT-bookDepth-2027-01-01.zip
+2027-01-01,daily,metrics,data/futures/um/daily/metrics/ARBUSDT/ARBUSDT-metrics-2027-01-01.zip
